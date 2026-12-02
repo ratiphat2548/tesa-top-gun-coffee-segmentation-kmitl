@@ -1,0 +1,6 @@
+# Raspberry Pi 5 inference; use a working 64-bit OS/Python environment.
+ultralytics==8.4.215
+numpy>=1.26,<3
+Pillow>=10
+opencv-python-headless>=4.10,<5
+ncnn==1.0.20261020

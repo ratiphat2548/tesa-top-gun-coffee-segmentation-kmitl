@@ -1,0 +1,5 @@
+model,scope,images,ground_truth,precision,Mask_P_pct,Mask_R_pct,Mask_mAP50_pct,Mask_mAP50_95_pct,package_F1_95_class_pct,model_MiB
+S_finetuned_before_ClassBoost,new_val,4,31,NCNN_FP16,68.82,82.40,86.00,77.81,58.06,19.94
+S_ClassBoost_before_regularization,new_val,4,31,NCNN_FP16,78.89,82.53,89.91,80.95,75.00,19.94
+S_finetuned_before_ClassBoost,old_val,127,3410,NCNN_FP16,84.78,89.60,93.21,86.47,76.61,19.94
+S_ClassBoost_before_regularization,old_val,127,3410,NCNN_FP16,86.73,88.65,94.87,88.10,76.44,19.94

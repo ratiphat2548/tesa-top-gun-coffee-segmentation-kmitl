@@ -1,0 +1,5 @@
+ultralytics==8.4.215
+numpy>=1.26
+Pillow>=10
+opencv-python-headless>=4.10
+ncnn

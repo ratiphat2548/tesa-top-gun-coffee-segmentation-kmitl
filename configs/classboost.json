@@ -1,0 +1,18 @@
+{
+  "dataset": {
+    "extra_synthetic": 200,
+    "real_augments": 8,
+    "hard_bonus": 4,
+    "hard_probability": 0.75,
+    "seed": 43
+  },
+  "training": {
+    "epochs": 20,
+    "batch": 2,
+    "patience": 7,
+    "lr0": 0.00003,
+    "second_trial": true
+  },
+  "inference": {"imgsz": 640, "conf": 0.35, "roi": "auto", "max_det": 500},
+  "guards": {"max_old_drop_pp": 2.0, "max_geometry_drop_pp": 2.0}
+}

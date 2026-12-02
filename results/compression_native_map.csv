@@ -1,0 +1,11 @@
+model,stage,scope,model_MiB,Mask_mAP50_pct,Mask_mAP50_95_pct
+S_original_PT,before_ClassBoost,new_val_framework,22.27,69.01,61.34
+S_original_PT,before_ClassBoost,old_val_framework,22.27,93.87,87.05
+S_finetuned_PT,before_ClassBoost,new_val_framework,22.26,86.00,78.53
+S_finetuned_PT,before_ClassBoost,old_val_framework,22.26,93.21,86.45
+S_finetuned_NCNN_FP32,before_ClassBoost,new_val_framework,39.68,86.00,78.53
+S_finetuned_NCNN_FP32,before_ClassBoost,old_val_framework,39.68,93.21,86.45
+S_finetuned_NCNN_FP16,before_ClassBoost,new_val_framework,19.94,86.00,77.81
+S_finetuned_NCNN_FP16,before_ClassBoost,old_val_framework,19.94,93.21,86.47
+S_pruned_recovered_NCNN_FP32,before_ClassBoost,new_val_framework,35.45,78.60,71.79
+S_pruned_recovered_NCNN_FP32,before_ClassBoost,old_val_framework,35.45,91.08,81.11

@@ -1,0 +1,11 @@
+{
+  "coffee_classboost/__init__.py": "afb6a3e37f9840a43e484201f28aaa0352989f1710cc1b240c5e31a08f75d3e8",
+  "coffee_classboost/bean_augment.py": "91ec836ce29e6c40dff71fd4a1175412431f05dbdab9a89f152f7c0bb002ee17",
+  "coffee_classboost/coffee_focus.py": "7ca79e1721a63356ac4233c1382ef92fa5372f7c0d9aff1f25ad62206863de56",
+  "coffee_classboost/core.py": "fb92662b2bd99ba0d9925c3e798338497de570168335d0a4ee47e2cbee1fab46",
+  "coffee_classboost/evaluate_day3.py": "3615dc27eda3127425f87a05f1171b0314ed0f93e8f5b5df71b55207d6705914",
+  "coffee_classboost/infer.py": "8ca0ed42ac9feced71d1ad5fab67bb1f02fe5e3bc4e4252a7fc8a1a246f1a823",
+  "pi/benchmark_pi.py": "b0d0d189e600f8726b39e61d59e6ff3483da8f1526d791fa88cb8e580b505b86",
+  "pi/infer.py": "8ca0ed42ac9feced71d1ad5fab67bb1f02fe5e3bc4e4252a7fc8a1a246f1a823",
+  "pi/requirements_pi.txt": "f698a5995f6809af3e0546395b22c9e4fd74a91a364d9138da33f31dd72b40f0"
+}

@@ -1,0 +1,8 @@
+{
+  "original_filename": "coffee_day3_s_classboost_finetune_ncnn_fp16.py",
+  "original_file_sha256": "d29e586fd28828ffb82e154f474a58b895e62ea4218ccc953b7c3e63c57e5efb",
+  "original_payload_sha256": "349cc85a3eb4488c76b1d0c50865b83c16a4804a6316b6024958b83d66a83946",
+  "scope": "Original ClassBoost cells 1-18; helper source bytes unchanged. Cells 19-33 excluded.",
+  "target": "Raspberry Pi 5",
+  "workflow": "S ClassBoost NCNN FP16 before regularization/final-refit"
+}

@@ -1,0 +1,12 @@
+# Versions are preserved from the supplied, previously used Colab.
+# Keep the CUDA-enabled torch/torchvision provided by the Colab GPU runtime.
+ultralytics==8.4.215
+opencv-python-headless>=4.10,<5
+numpy<3
+Pillow>=10
+scipy>=1.11
+PyYAML>=6
+tqdm>=4.66
+pandas>=2
+ncnn==1.0.20261020
+pnnx==20260526
